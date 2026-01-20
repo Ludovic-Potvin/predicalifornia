@@ -1,0 +1,7 @@
+[project]
+name = "smallproject"
+version = "0.1.0"
+description = "Small notebook to try stuff out"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
